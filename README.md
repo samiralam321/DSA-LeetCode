@@ -259,6 +259,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/samiralam321/DSA-LeetCode/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/samiralam321/DSA-LeetCode/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/samiralam321/DSA-LeetCode/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/samiralam321/DSA-LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -619,6 +620,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/samiralam321/DSA-LeetCode/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/samiralam321/DSA-LeetCode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/samiralam321/DSA-LeetCode/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
+| [3884-first-matching-character-from-both-ends](https://github.com/samiralam321/DSA-LeetCode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
